@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ReviewPulse</title>
+    <link href="https://cdn.tailwindcss.com" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <script defer src="js/dashboard.js"></script>
+</head>
+<body class="bg-dark text-white font-inter">
+    <div class="flex">
+        <nav class="w-1/6 bg-purple-700 h-screen p-4">
+            <ul>
+                <li>Dashboard</li>
+                <li>My Locations</li>
+                <li>Settings</li>
+            </ul>
+        </nav>
+        <main class="w-5/6 p-4">
+            <h1 class="text-3xl">My Dashboard</h1>
+            <div class="grid grid-cols-3 gap-4 mt-4">
+                <div class="bg-purple-500 p-4 rounded">
+                    <h2>Total Reviews</h2>
+                    <p>1234</p>
+                </div>
+                <div class="bg-purple-500 p-4 rounded">
+                    <h2>Average Rating</h2>
+                    <p>4.5</p>
+                </div>
+                <div class="bg-purple-500 p-4 rounded">
+                    <h2>New This Week</h2>
+                    <p>12</p>
+                </div>
+            </div>
+            <button class="mt-4 bg-white text-purple-500 p-2 rounded">Add Location</button>
+        </main>
+    </div>
+</body>
+</html>
